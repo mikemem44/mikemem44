@@ -1,6 +1,6 @@
 # Hi there, I'm Mikel!
 
-I'm a Front End Developer based in Nicaragua. I specialize in building responsive, modern web applications using Next.js, React, and TypeScript, with a strong focus on clean UI and maintainable code. I enjoy working across the full front end layer — from setting up project architecture and data-fetching patterns to crafting the visual details that shape the user experience. I started with a passion for how things look on screen and grew into an appreciation for how they're built behind it — learning to write code that's as organized as the interfaces it produces. 
+I'm a Front End Developer based in Nicaragua. I specialize in building responsive, modern web applications using Next.js, React, and TypeScript, with a strong focus on clean UI and maintainable code. I enjoy working across the full front end layer; from setting up project architecture and data-fetching patterns to crafting the visual details that shape the user experience. I started with a passion for how things look on screen and grew into an appreciation for how they're built behind it, learning to write code that's as organized as the interfaces it produces. 
 
 ---
 
